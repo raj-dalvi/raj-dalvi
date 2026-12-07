@@ -7,7 +7,7 @@ I'm a First-Year Computer Engineering student focused on Building strong Skills 
 ### 💻 About Me
 - 🔭 **Currently Focusing On:** Advanced C programming concepts (pointers, memory management, structures, and system fundamentals)
 - 🌱 **Learning Roadmap:** C++ and Full-Stack Web Development, progressing toward Data Structures & Algorithms (DSA)
-- 💬 **Languages Spoken:** English, Marathi, Hindi, and basic German
+- 💬 **Languages Spoken:** English, Marathi, Hindi, and German
 - 🏋️ **Hobbies & Interests:** Daily weightlifting/gym, cars, maps & global geography, and movies (Marvel, Harry Potter)
 
 ---
